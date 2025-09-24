@@ -1,0 +1,7 @@
+streamlit>=1.32.0 # Streamlit for building the web app
+PyPDF2>=3.0.1 # PyPDF2 for PDF file handling
+python-dotenv>=1.0.1 # python-dotenv for environment variable management to Fetch Google API key
+sentence-transformers>=2.2.2 # Sentence Transformers for embedding generation
+faiss-cpu>=1.7.4 # FAISS for efficient similarity search
+google-generativeai>=0.6.18 # Google Generative AI for LLM capabilities
+numpy>=1.24.0 # NumPy for numerical operations
